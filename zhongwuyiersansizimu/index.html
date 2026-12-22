@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中午一二三四字幕_午间视频字幕校对_一二三四字幕组</title>
+<meta name="description" content="中午一二三四字幕：专注午间短视频字幕校对与时间轴优化，提供人工校对、双语字幕、时间轴微调与格式转换服务，让每一条正午内容清晰可读、准时上线。">
+<meta name="keywords" content="中午一二三四字幕,午间视频字幕,字幕校对,时间轴优化">
+<meta property="og:title" content="中午一二三四字幕_午间视频字幕校对_一二三四字幕组">
+<meta property="og:description" content="中午一二三四字幕提供正午时段短视频字幕的人工校对、时间轴优化与多格式输出。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhongwuyiersansi-zimu.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#144a5e;
+  --brand-soft:#e7f1f5;
+  --accent:#e8871e;
+  --accent-soft:#fdf1e3;
+  --ink:#1d2b31;
+  --muted:#5c6f78;
+  --line:#d8e2e7;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,74,94,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent);text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部导航 */
+.topbar{background:var(--brand-deep);color:#eaf4f7;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.4rem 0}
+.topbar span{opacity:.9}
+
+header.site{position:sticky;top:0;z-index:50;background:rgba(247,250,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo-mark{width:2.2rem;height:2.2rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.95rem}
+nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0}
+nav a{font-size:.94rem;color:var(--ink);padding:.25rem 0;border-bottom:2px solid transparent;font-weight:600}
+nav a:hover,nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer}
+
+/* 首屏 */
+.hero{padding:3.2rem 0 2.6rem;background:
+  radial-gradient(900px 420px at 88% -10%,rgba(232,135,30,.16),transparent 60%),
+  radial-gradient(700px 380px at 0% 10%,rgba(31,111,139,.14),transparent 62%),
+  #f7fafb;}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand-soft);color:var(--brand-deep);border:1px solid #cfe2e9;padding:.22rem .75rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.68rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(20,74,94,.22)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#b9d3dd}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:2rem}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem;letter-spacing:-.01em}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.sec-head p{color:var(--muted);margin:.5rem 0 0}
+.grid{display:grid;gap:1.3rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 10px rgba(20,74,94,.04);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3dd}
+.card p{color:var(--muted);font-size:.94rem;margin:.3rem 0 0}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:.15rem .55rem;border-radius:6px;margin-bottom:.6rem}
+.icon{width:2.5rem;height:2.5rem;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;margin-bottom:.8rem}
+
+/* 流程 */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:12px;padding:1.2rem}
+.step::before{counter-increment:s;content:"0" counter(s);font-weight:800;color:var(--accent);font-size:.95rem;letter-spacing:.08em}
+.step h3{margin:.35rem 0 .35rem}
+.step p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* 筛选与列表 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid #b9d3dd;background:#fff;color:var(--brand-deep);border-radius:999px;padding:.38rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{margin-left:auto;display:flex;gap:.5rem;flex-wrap:wrap}
+.search-box input{padding:.5rem .9rem;border:1px solid #b9d3dd;border-radius:10px;font-size:.9rem;min-width:15rem;background:#fff;color:var(--ink)}
+.search-box input::placeholder{color:#93a6ae}
+.work-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.work .thumb{aspect-ratio:16/9;overflow:hidden;background:var(--brand-soft)}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.05)}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1rem;margin:0}
+.work-body p{color:var(--muted);font-size:.9rem;margin:0}
+.meta{font-size:.8rem;color:#8a9aa2;display:flex;gap:.6rem;flex-wrap:wrap}
+.work-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.mini-btn{border:1px solid #cfe2e9;background:#fff;color:var(--brand-deep);border-radius:9px;padding:.32rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.18s}
+.mini-btn:hover{border-color:var(--accent);color:var(--accent)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b56410}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 文章/解析 */
+.article-flow{display:grid;grid-template-columns:1.6fr .9fr;gap:2.2rem}
+.article-flow article p{color:#3c4d54;font-size:.98rem}
+.article-flow article h3{margin-top:1.4rem;color:var(--brand-deep)}
+.side-box{background:linear-gradient(160deg,var(--brand-deep),#1b5b73);color:#e9f4f8;border-radius:var(--radius);padding:1.4rem;align-self:start;box-shadow:var(--shadow)}
+.side-box h3{color:#fff;margin-bottom:.6rem}
+.side-box p{color:#cfe3ea;font-size:.92rem}
+.side-box ul{list-style:none;padding:0;margin:.9rem 0 0;display:grid;gap:.55rem;font-size:.9rem}
+.side-box li{padding-left:1.1rem;position:relative;color:#dcedf3}
+.side-box li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;align-items:center}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{color:var(--accent);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.quote::before{content:"“";position:absolute;top:-6px;left:14px;font-size:3rem;color:var(--brand-soft);font-family:Georgia,serif}
+.quote p{position:relative;color:#3c4d54;font-size:.94rem;margin:0 0 .8rem}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--brand-deep);font-weight:700}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow)}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta h2::after{margin-inline:auto;background:linear-gradient(90deg,#fff,var(--accent))}
+.cta p{color:#d9eaf1;max-width:640px;margin:.6rem auto 1.4rem}
+.cta .btn-ghost{background:#fff;color:var(--brand-deep);border-color:#fff}
+.cta .btn-ghost:hover{color:var(--accent)}
+
+/* 页脚 */
+footer.site{background:#123c4d;color:#bcd4dd;padding:2.6rem 0 1.6rem;margin-top:3rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+footer a{color:#bcd4dd}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93b0bb}
+
+/* 悬浮按钮与提示 */
+.to-top{position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(20,74,94,.3);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:#123c4d;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g3,.work-list,.steps{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid,.article-flow{grid-template-columns:1fr}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex}
+  nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0}
+  nav a{display:block;padding:.72rem 0;border-bottom:1px solid var(--line);border-bottom-color:var(--line)}
+  nav a:hover{border-bottom-color:var(--accent)}
+  .nav-row{position:relative}
+  section{padding:2.4rem 0}
+  .g3,.g2,.g4,.work-list,.steps,.quotes,.foot-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0;width:100%}
+  .hero-stats{gap:1.2rem}
+  h1{font-size:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>正午档字幕服务 · 每日 11:30 前交付</span>
+    <span>人工校对 / 双语字幕 / 时间轴优化</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top"><span class="logo-mark">午字</span>中午一二三四字幕</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#services">服务项目</a></li>
+        <li><a href="#process">校对流程</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#insight">字幕解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">午间内容专用字幕工坊</span>
+        <h1>中午一二三四字幕，让正午视频<em>一分钟内看懂</em></h1>
+        <p class="lead">中午一二三四字幕是一支专注午间短视频的字幕团队。我们围绕中午一二三四字幕的时间轴精度、断句节奏与阅读舒适度反复打磨，为主播、品牌与栏目提供人工校对、双语翻译、格式转换与成片质检，确保每条内容在观众午休的碎片时间里被完整读懂。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看字幕案例</a>
+          <a class="btn btn-ghost" href="#contact">预约正午排版</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4,800+</b><span>条准时交付字幕</span></div>
+          <div><b>11:30</b><span>每日截稿时间点</span></div>
+          <div><b>99.2%</b><span>人工校对标点准确率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/noon-subtitle-hero/900/620" alt="中午一二三四字幕团队在正午时段进行视频字幕人工校对与时间轴调整" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中午一二三四字幕提供的四项核心服务</h2>
+        <p>中午时段观众习惯边吃饭边看视频，字幕必须在两秒内进入视线。中午一二三四字幕把「按时、按节奏、按可读性」拆成四项可交付的服务，帮助内容方把正午档的字幕质量稳定下来。</p>
+      </div>
+      <div class="grid g4">
+        <div class="card">
+          <div class="icon">校</div>
+          <span class="tag">人工校对</span>
+          <h3>逐句核对字幕文本</h3>
+          <p>中午一二三四字幕安排逐句人工比对音频与文稿，修正同音错字、口语重复与语义偏差，保证正午内容的表述与画面一致，避免观众误解关键信息。</p>
+        </div>
+        <div class="card">
+          <div class="icon">轴</div>
+          <span class="tag">时间轴优化</span>
+          <h3>断句与入出点微调</h3>
+          <p>针对中午一二三四字幕的节奏特点，我们把长句拆成适合横屏阅读的短行，控制每行不超过十四字，并微调入点与出点，让字幕"跟得上嘴"。</p>
+        </div>
+        <div class="card">
+          <div class="icon">双</div>
+          <span class="tag">双语字幕</span>
+          <h3>中外文对照排版</h3>
+          <p>中午一二三四字幕提供中英双语与中日常见类型的对照字幕，上下行比例、字号层级与安全边距统一规范，适配竖屏与横屏两种投放场景。</p>
+        </div>
+        <div class="card">
+          <div class="icon">转</div>
+          <span class="tag">格式转换</span>
+          <h3>多平台文件输出</h3>
+          <p>中午一二三四字幕支持 SRT、ASS、VTT 等格式互转，并按平台要求调整帧率与字符编码，交付前统一做烧录测试，减少上线环节的返工。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中午一二三四字幕的四步校对流程</h2>
+        <p>正午内容上新快、容错低，中午一二三四字幕以固定节奏推进每一条项目，从收件到回传都有明确节点，让合作方随时知道进度。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>收件与建档</h3>
+          <p>接收原始视频与参考文稿，登记时长、语言、投放平台与交付时间，中午一二三四字幕在半小时内给出排期与报价。</p>
+        </div>
+        <div class="step">
+          <h3>听打与初排</h3>
+          <p>按中午一二三四字幕的内部规范完成听打初稿，标记听不清的片段与专有名词，供后续环节复核。</p>
+        </div>
+        <div class="step">
+          <h3>人工校对</h3>
+          <p>逐句核对文字与时间轴，统一标点、数字与计量单位写法，中午一二三四字幕重点检查正午档常见的口播误差。</p>
+        </div>
+        <div class="step">
+          <h3>质检与回传</h3>
+          <p>在真实播放器中做烧录抽检，确认无错行、无溢出、无遮挡后回传成片与源文件，中午一二三四字幕同步附上校对说明。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中午一二三四字幕的近期案例作品</h2>
+        <p>以下为中午一二三四字幕近期完成的午间档字幕项目，可按内容类型筛选，或直接输入关键词检索。点击卡片下方的按钮可收藏、点赞，方便后续回看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="food">美食午餐</button>
+        <button class="chip" data-filter="talk">午问访谈</button>
+        <button class="chip" data-filter="edu">知识科普</button>
+        <button class="chip" data-filter="biz">品牌短片</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px">搜索案例</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如：时间轴 / 双语">
+        </div>
+      </div>
+
+      <div class="work-list" id="workList">
+        <article class="work" data-cat="food" data-keywords="美食 午餐 时间轴 断句">
+          <div class="thumb"><img src="https://picsum.photos/seed/noon-lunch/640/360" alt="中午一二三四字幕为美食午餐短视频制作的时间轴对齐字幕成品" loading="lazy" width="640" height="360"></div>
+          <div class="work-body">
+            <h3>正午食堂探店特辑</h3>
+            <p>把连续口播拆成短行字幕，控制在每行十三字以内，午休观众的阅读负担明显下降。</p>
+            <div class="meta"><span>美食午餐</span><span>时长 08:42</span><span>SRT + 烧录</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-n="36">👍 点赞 36</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="talk" data-keywords="访谈 午问 双语 校对">
+          <div class="thumb"><img src="https://picsum.photos/seed/noon-talk/640/360" alt="中午一二三四字幕为午间访谈节目制作的双语对照字幕截图" loading="lazy" width="640" height="360"></div>
+          <div class="work-body">
+            <h3>午问人物访谈第十二期</h3>
+            <p>双人对话场景下区分说话人标识，双语上下行比例重新设定，避免小屏遮挡画面主体。</p>
+            <div class="meta"><span>午间访谈</span><span>时长 14:20</span><span>ASS 双语</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-n="52">👍 点赞 52</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="edu" data-keywords="科普 知识 专有名词 标点">
+          <div class="thumb"><img src="https://picsum.photos/seed/noon-science/640/360" alt="中午一二三四字幕为知识科普短视频校对专业术语与数字单位字幕" loading="lazy" width="640" height="360"></div>
+          <div class="work-body">
+            <h3>午间三分钟科学</h3>
+            <p>统一专有名词译名与数字单位写法，把口语化表达改写为书面字幕，读起来更稳。</p>
+            <div class="meta"><span>知识科普</span><span>时长 03:05</span><span>VTT 输出</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-n="28">👍 点赞 28</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="biz" data-keywords="品牌 短片 格式转换 质检">
+          <div class="thumb"><img src="https://picsum.photos/seed/noon-brand/640/360" alt="中午一二三四字幕为品牌午间短片完成格式转换与烧录质检" loading="lazy" width="640" height="360"></div>
+          <div class="work-body">
+            <h3>品牌正午新品短片</h3>
+            <p>按平台安全区调整字幕位置，输出横竖两版文件，上线前完成三轮播放器抽检。</p>
+            <div class="meta"><span>品牌短片</span><span>时长 01:30</span><span>双版本交付</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-n="19">👍 点赞 19</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="food" data-keywords="美食 做法 断句 节奏">
+          <div class="thumb"><img src="https://picsum.photos/seed/noon-cook/640/360" alt="中午一二三四字幕为午间做菜教学视频优化字幕断句节奏" loading="lazy" width="640" height="360"></div>
+          <div class="work-body">
+            <h3>午休快手菜三十秒</h3>
+            <p>步骤口播与画面动作重新对齐入出点，关键食材与用量单独成行，方便观众暂停查看。</p>
+            <div class="meta"><span>美食午餐</span><span>时长 02:18</span><span>SRT 校对</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-n="41">👍 点赞 41</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="edu" data-keywords="科普 时间轴 人工校对">
+          <div class="thumb"><img src="https://picsum.photos/seed/noon-history/640/360" alt="中午一二三四字幕为历史科普午间视频进行人工校对与时间轴修正" loading="lazy" width="640" height="360"></div>
+          <div class="work-body">
+            <h3>中午十一点半说历史</h3>
+            <p>密集人名与年代数字逐一核对，长句拆分为两个镜头，字幕与转场同步收尾。</p>
+            <div class="meta"><span>知识科普</span><span>时长 06:11</span><span>人工校对</span></div>
+            <div class="work-actions">
+              <button class="mini-btn like" data-n="33">👍 点赞 33</button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的字幕案例，换个关键词试试，或直接联系我们安排定制校对。</p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中午一二三四字幕的校对解析</h2>
+        <p>字幕不是把话录下来，而是把节奏重新安排。以下三点是中午一二三四字幕在正午档项目中最常处理的问题，也是我们判断成片可读性的依据。</p>
+      </div>
+      <div class="article-flow">
+        <article>
+          <h3>一、断句决定阅读速度</h3>
+          <p>午间观众处在注意力切换频繁的环境中，眼睛留给字幕的时间通常只有两到三秒。中午一二三四字幕的断句原则是：一行一个语义单元，避免把动词和宾语拆到两个镜头；口语中的语气词如"就是""然后"在不影响原意时可适当省略，但人物情绪表达必须保留。这样一来，字幕与语音形成轻微的提前量，观众在听到之前已经看到，阅读就变得轻松。</p>
+
+          <h3>二、标点要与语气对齐</h3>
+          <p>很多正午短视频的字幕看起来拥挤，根源在于标点被整体删除。中午一二三四字幕保留必要的顿号与句末标点，用问号与感叹号还原语气起伏，同时剔除连续出现的省略号与破折号。对于数字、金额与时间，统一采用阿拉伯数字加单位的写法；对于专有名词，首次出现时给出完整名称，后文再简写，避免观众在午休时间还要回溯上下文。</p>
+
+          <h3>三、时间轴要留出呼吸感</h3>
+          <p>时间轴的空隙同样是一种信息。中午一二三四字幕会在镜头切换处主动加入两到四帧的空隙，让字幕随画面呼吸；在连续快节奏剪辑里则缩短单条停留时间，保证不出现叠行。对于访谈与对话内容，我们为说话人设置不同的颜色与位置标识，观众不用费力分辨谁在讲话。最后一步的烧录抽检，会检查字幕是否压住人脸、是否超出安全区，确保成片在任何屏幕上都能被一眼看完。</p>
+        </article>
+        <aside class="side-box">
+          <h3>正午档字幕的三条硬标准</h3>
+          <p>这是中午一二三四字幕交付前必须逐条核对的项目。</p>
+          <ul>
+            <li>单行不超过十四字，单屏不超过两行</li>
+            <li>入点不晚于语音起始，出点留出两帧余量</li>
+            <li>错字、漏字与标点不规范零容忍</li>
+            <li>横竖屏版本分开校验安全区</li>
+            <li>同批次项目统一术语与译名表</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>合作方对中午一二三四字幕的评价</h2>
+        <p>来自午间栏目编导、品牌内容负责人与短视频工作室的真实反馈，他们看重的是交付时间与稳定度。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>我们的午间栏目每天十一点必须上线，中午一二三四字幕总能在截稿前两小时把校对稿发回来，抽检几次几乎没有错字，团队配合很默契。</p>
+          <cite>—— 午间栏目编导 · 林老师</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>双语字幕的上下行比例调整后，小屏手机上的阅读体验明显变好。中午一二三四字幕给的安全区建议，我们后来直接用进了所有竖屏模板。</p>
+          <cite>—— 品牌内容负责人 · 陈女士</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>合作半年，最省心的是时间轴。他们拆分长句的方式很适合快剪节奏，观众在评论区也不再问"刚才说了什么"。</p>
+          <cite>—— 短视频工作室制片 · 周先生</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>中午一二三四字幕常见问题</h2>
+        <p>关于交付时间、文件格式与修改次数的常见疑问，点击问题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中午一二三四字幕的交付时间是怎样的？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>午间档项目默认在当日十一时三十分前回传校对稿与成片文件。时长十分钟以内的项目，通常在收件后四小时内交付；急单可提前联系，中午一二三四字幕会安排专人对口跟进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">支持哪些字幕文件格式？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>中午一二三四字幕支持 SRT、ASS、VTT 三种常用格式，并可输出烧录版与无字幕干净版。若平台有特殊帧率或编码要求，请在收件时一并说明，我们会统一调整后交付。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">校对不满意可以修改吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可以。中午一二三四字幕对每条项目提供两轮免费修改，重点覆盖断句、标点与时间轴偏移。修改意见请在回传后二十四小时内反馈，我们会优先排入当日处理队列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有原始文稿可以只做听打吗？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>可以。中午一二三四字幕提供从零听打到人工校对的完整流程，会比较耗时但结果稳定。若音频中有较多方言或专业术语，建议先提供术语表，能显著提升准确率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保留校对记录与术语表？<span class="arrow">＋</span></button>
+          <div class="faq-a"><p>中午一二三四字幕会在项目结束时附上校对说明，列出新增术语、统一写法与易错点。这些内容会沉淀到你的专属术语表，后续同系列项目可直接复用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>让正午内容被完整读懂</h2>
+        <p>把正午档视频交给中午一二三四字幕，我们按你的截稿时间反向排期，从听打、人工校对到烧录质检一次完成。留下需求即可获得排期与报价参考。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <a class="btn btn-primary" href="#works">回顾案例作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>中午一二三四字幕</h4>
+        <p style="font-size:.88rem;color:#a9c6d1;margin:0">专注午间短视频字幕人工校对、时间轴优化与多格式输出。中午一二三四字幕，让每条正午内容清晰可读、准时上线。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#services">人工字幕校对</a></li>
+          <li><a href="#services">时间轴优化</a></li>
+          <li><a href="#services">双语字幕排版</a></li>
+          <li><a href="#services">格式转换输出</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#process">校对流程</a></li>
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#insight">字幕解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与时间</h4>
+        <ul>
+          <li>每日 09:00–18:00 接单</li>
+          <li>午间档截稿 11:30</li>
+          <li>邮箱：hello@noon-subtitle.example</li>
+          <li>更新时间：2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中午一二三四字幕 · 保留所有权利</span>
+      <span>关键词：中午一二三四字幕 · 午间视频字幕 · 字幕校对 · 时间轴优化</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"中午一二三四字幕",
+  "alternateName":"一二三四字幕组",
+  "description":"中午一二三四字幕专注午间短视频的人工字幕校对、时间轴优化与多格式输出服务。",
+  "url":"https://www.zhongwuyiersansi-zimu.example/",
+  "email":"hello@noon-subtitle.example",
+  "foundingDate":"2021-05-18",
+  "areaServed":"CN",
+  "knowsAbout":["中午一二三四字幕","午间视频字幕","字幕人工校对","时间轴优化","双语字幕"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"客户服务",
+    "email":"hello@noon-subtitle.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中午一二三四字幕",
+  "url":"https://www.zhongwuyiersansi-zimu.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.zhongwuyiersansi-zimu.example/#works?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 案例筛选与搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works=Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    works.forEach(function(w){
+      var catOk=(currentFilter==='all'||w.dataset.cat===currentFilter);
+      var text=(w.dataset.keywords+' '+w.textContent).toLowerCase();
+      var qOk=(!q||text.indexOf(q)>-1);
+      var show=catOk&&qOk;
+      w.style.display=show?'flex':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    var base=parseInt(btn.dataset.n,10)||0;
+    var liked=false;
+    btn.addEventListener('click',function(){
+      liked=!liked;
+      var n=liked?base+1:base;
+      btn.classList.toggle('liked',liked);
+      btn.textContent=(liked?'👍 已赞 ':'👍 点赞 ')+n;
+      showToast(liked?'已为这条字幕案例点赞':'已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    var saved=false;
+    btn.addEventListener('click',function(){
+      saved=!saved;
+      btn.classList.toggle('saved',saved);
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏，稍后可回看':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('本页链接已复制到剪贴板');}
+    catch(e){showToast('复制失败，请手动保存地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
