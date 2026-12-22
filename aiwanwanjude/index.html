@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱玩玩具的大成全集_大成玩具开箱合集_爱玩玩具的大成作品</title>
+<meta name="description" content="爱玩玩具的大成全集聚合页面，收录大成玩具开箱、测评、复刻与修复系列内容，提供完整目录、观看指南与最新更新动态，方便粉丝一键查找。">
+<meta name="keywords" content="爱玩玩具的大成全集,大成玩具开箱,大成玩具作品,玩具测评合集">
+<meta name="theme-color" content="#1f6feb">
+<link rel="canonical" href="https://aicooltoys.example.cn/dacheng">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱玩玩具的大成全集",
+  "url": "https://aicooltoys.example.cn/dacheng",
+  "description": "爱玩玩具的大成全集官方聚合，收录爱玩玩具的大成全部开箱、测评与修复系列内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "爱玩玩具的大成",
+    "logo": "https://aicooltoys.example.cn/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#12428c;
+  --brand-light:#e6f0ff;
+  --accent:#ff8a3d;
+  --ink:#16202e;
+  --ink-soft:#4a596c;
+  --line:#dbe3ec;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,66,140,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:66px;}
+.logo{
+  font-size:clamp(1rem,2.4vw,1.25rem);
+  font-weight:800;
+  letter-spacing:.5px;
+  color:var(--brand-dark);
+  white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  box-shadow:0 0 0 4px var(--brand-light);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.93rem;font-weight:600;
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(255,138,61,.18),transparent 60%),
+    radial-gradient(760px 420px at 92% 0%,rgba(31,111,235,.20),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2rem,5vw,3.6rem) 0 clamp(1.6rem,4vw,2.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+.badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.6px;padding:.28rem .75rem;border-radius:999px;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.55rem,4.4vw,2.5rem);line-height:1.28;margin:.85rem 0 .8rem;
+  letter-spacing:.3px;
+}
+.hero h1 span{color:var(--brand);}
+.lead{color:var(--ink-soft);font-size:clamp(.95rem,1.7vw,1.05rem);max-width:40em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.62rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(31,111,235,.34);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-media img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(180deg,transparent,rgba(18,32,48,.82));
+  color:#fff;font-size:.85rem;
+}
+.hero-stats{display:flex;gap:clamp(.8rem,3vw,2rem);margin-top:1.6rem;flex-wrap:wrap;}
+.stat strong{display:block;font-size:clamp(1.1rem,2.6vw,1.5rem);color:var(--brand-dark);}
+.stat span{font-size:.82rem;color:var(--ink-soft);}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2rem,4.6vw,3.4rem) 0;}
+.section-head{margin-bottom:1.5rem;max-width:820px;}
+.section-head .eyebrow{
+  font-size:.78rem;font-weight:800;letter-spacing:1.6px;color:var(--accent);text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.25rem,3vw,1.75rem);margin:.35rem 0 .5rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);font-size:.95rem;}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+
+/* ---------- About / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.about-text h3{font-size:1.05rem;margin:1.1rem 0 .4rem;color:var(--brand-dark);}
+.about-text p{color:var(--ink-soft);font-size:.95rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.1rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--ink-soft);font-weight:600;
+}
+
+/* ---------- Filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  padding:.9rem;border-radius:var(--radius);margin-bottom:1.4rem;
+}
+.filter-bar label{font-size:.88rem;font-weight:700;color:var(--ink-soft);}
+#searchInput{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;font-family:inherit;background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+#searchInput:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);outline:none;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:all .22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.85rem;color:var(--ink-soft);margin-left:auto;}
+
+/* ---------- Cards ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.15rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 36px rgba(18,66,140,.16);border-color:#c5d9f7;}
+.card-thumb{position:relative;overflow:hidden;background:var(--brand-light);}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,32,48,.78);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{font-size:1rem;line-height:1.45;}
+.card-body p{font-size:.88rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;gap:.8rem;font-size:.78rem;color:#7c8b9d;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .78rem;font-size:.8rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;font-family:inherit;transition:all .22s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:#fff1e8;border-color:var(--accent);color:#c25a10;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;position:relative;padding-left:1.4rem;}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent));border-radius:2px;}
+.timeline li{position:relative;padding:.55rem 0 .95rem;padding-left:.9rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.08rem;top:1.05rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.4px;}
+.timeline strong{display:block;font-size:.98rem;margin:.15rem 0 .2rem;}
+.timeline p{font-size:.9rem;color:var(--ink-soft);}
+
+/* ---------- FAQ ---------- */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden;transition:box-shadow .25s;}
+.faq-item:hover{box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;font-size:.97rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .3s;flex-shrink:0;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);}
+
+/* ---------- Comments ---------- */
+.comment-status{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem;font-size:.88rem;color:var(--ink-soft);}
+.comment-list{list-style:none;display:grid;gap:.8rem;}
+.comment-list li{padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fff;}
+.comment-list .who{font-weight:800;font-size:.9rem;color:var(--brand-dark);}
+.comment-list p{font-size:.9rem;color:var(--ink-soft);margin-top:.25rem;}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#3f8bff);
+  border-radius:22px;color:#fff;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.15rem,2.8vw,1.6rem);margin-bottom:.5rem;}
+.cta p{opacity:.92;font-size:.94rem;}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.28);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#101c2b;color:#b9c7d8;padding:clamp(1.8rem,4vw,2.8rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer p{font-size:.86rem;line-height:1.9;}
+.site-footer ul{list-style:none;display:grid;gap:.42rem;}
+.site-footer a{color:#b9c7d8;font-size:.86rem;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
+
+/* ---------- Utilities ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.15rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 8px 22px rgba(31,111,235,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,43,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.6rem;font-size:1.1rem;color:var(--brand-dark);}
+.modal p{font-size:.9rem;color:var(--ink-soft);}
+.modal-close{float:right;border:0;background:var(--brand-light);color:var(--brand-dark);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;}
+.hidden{display:none!important;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .header-inner{height:60px;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:60px;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(18,66,140,.12);
+    display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.65rem .7rem;font-size:.95rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .result-hint{margin-left:0;width:100%;}
+  .hero-stats{gap:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;transition-duration:.001ms!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>爱玩玩具的大成全集</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#intro">大成其人</a></li>
+        <li><a href="#episodes">全集目录</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#comments">粉丝评论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">官方聚合 · 持续收录</span>
+        <h1>爱玩玩具的大成全集，<span>把每一次拆盒都留下来</span></h1>
+        <p class="lead">从经典积木、变形机甲到复古铁皮与原创手办，爱玩玩具的大成用十年时间攒下了一整套开箱、测评与修复内容。这里按系列、年份和主题整理成完整的爱玩玩具的大成全集，方便新老朋友一次看全，随时回看那些被反复播放的经典瞬间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">浏览全集目录 ↓</a>
+          <a class="btn btn-ghost" href="#guide">观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>320+</strong><span>收录集数</span></div>
+          <div class="stat"><strong>12</strong><span>主题系列</span></div>
+          <div class="stat"><strong>1800万+</strong><span>累计播放</span></div>
+          <div class="stat"><strong>每周三</strong><span>固定更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=1200&q=80" alt="爱玩玩具的大成在桌面摆放积木与模型玩具准备开箱">
+        <figcaption>爱玩玩具的大成全集 · 桌面开箱实录现场</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2>爱玩玩具的大成是谁：一个把玩具当学问来研究的人</h2>
+        <p>不追热点、不喊口号，只把每一件玩具的来路、结构和手感说清楚。这是爱玩玩具的大成全集能被反复观看的根本原因。</p>
+      </div>
+      <div class="split">
+        <div class="about-text">
+          <h3>从拆盒到拆解，从欣赏到修复</h3>
+          <p>爱玩玩具的大成最早只是给自己收藏的模型拍几段小视频，后来慢慢形成固定栏目：开箱看涂装与配件、测评讲关节与可动、修复记录老玩具的翻新过程。爱玩玩具的大成全集里，每一集都有明确的观看重点，适合边看边记。</p>
+          <h3>内容克制的三条原则</h3>
+          <p>第一，不做夸张标题；第二，不回避缺点，可动差、涂装溢色、价格虚高都会直说；第三，爱玩玩具的大成全集中的推荐以“适合谁玩”而不是“值不值”为标准，因为每个人的收藏目的并不一样。</p>
+          <h3>关于这份全集的整理方式</h3>
+          <p>爱玩玩具的大成全集不是简单的时间流水账，而是按主题重组：入门向、进阶向、怀旧向、修复向分别成册，同时保留原始播出年份，便于老观众按记忆检索。页面下方的目录支持关键词过滤，可以按系列名称、玩具类型或年份快速定位。</p>
+          <div class="tag-row">
+            <span class="tag">积木拼搭</span>
+            <span class="tag">机甲变形</span>
+            <span class="tag">复古铁皮</span>
+            <span class="tag">原创手办</span>
+            <span class="tag">玩具修复</span>
+            <span class="tag">收藏建议</span>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=1100&q=80" alt="收藏架上整齐摆放的机甲模型与积木套装，属于爱玩玩具的大成收藏">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Episodes -->
+  <section id="episodes">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Episodes</div>
+        <h2>爱玩玩具的大成全集目录</h2>
+        <p>输入关键词即可实时筛选，支持按系列归类。点击卡片内的点赞与收藏按钮可以记录你的观看偏好。</p>
+      </div>
+
+      <div class="filter-bar panel">
+        <label for="searchInput">筛选</label>
+        <input id="searchInput" type="search" placeholder="搜索系列名称、玩具类型或年份…" autocomplete="off">
+        <button class="chip is-active" data-tag="all">全部</button>
+        <button class="chip" data-tag="积木">积木</button>
+        <button class="chip" data-tag="机甲">机甲</button>
+        <button class="chip" data-tag="复古">复古</button>
+        <button class="chip" data-tag="修复">修复</button>
+        <span class="result-hint" id="resultHint" aria-live="polite">共 8 个主题系列</span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tag="积木" data-keys="积木 入门 拼搭 2021">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集入门积木拼搭系列，桌面散落的彩色积木">
+            <span class="card-badge">积木 · 入门</span>
+          </div>
+          <div class="card-body">
+            <h3>入门积木十八讲：从第一块砖开始</h3>
+            <p>面向零基础观众的拼搭入门系列，讲清说明书读法、分件逻辑与常见拼错点。爱玩玩具的大成用最笨的办法演示，把每一步都拍完整。</p>
+            <div class="card-meta"><span>2021 起</span><span>18 集</span><span>入门向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">1286</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="机甲" data-keys="机甲 变形 关节 2022">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集机甲变形系列测评中的可动机甲模型">
+            <span class="card-badge">机甲 · 测评</span>
+          </div>
+          <div class="card-body">
+            <h3>机甲可动测评：关节极限在哪里</h3>
+            <p>逐款测试肩、肘、髋、膝的活动范围，用统一角度实拍对比。爱玩玩具的大成坚持同一套测试标准，让不同价位机甲的差距一目了然。</p>
+            <div class="card-meta"><span>2022 起</span><span>42 集</span><span>进阶向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">2140</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="复古" data-keys="复古 铁皮 怀旧 2020">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集复古玩具系列的老式发条铁皮玩具特写">
+            <span class="card-badge">复古 · 怀旧</span>
+          </div>
+          <div class="card-body">
+            <h3>复古铁皮往事：发条与马达的故事</h3>
+            <p>从旧货市场淘来的铁皮玩具，往往比想象中更耐看。这一册记录它们的年代、产地和上弦声音，也记录爱玩玩具的大成的入手过程。</p>
+            <div class="card-meta"><span>2020 起</span><span>26 集</span><span>怀旧向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">964</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="修复" data-keys="修复 翻新 清洁 2023">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集修复系列中在台灯下处理旧玩具零件的画面">
+            <span class="card-badge">修复 · 记录</span>
+          </div>
+          <div class="card-body">
+            <h3>旧玩具修复手记：让生锈的关节重新转起来</h3>
+            <p>清洁、除锈、补漆、更换弹簧，四个步骤反复出现却每次都有新问题。爱玩玩具的大成把失败镜头也留在爱玩玩具的大成全集里。</p>
+            <div class="card-meta"><span>2023 起</span><span>31 集</span><span>动手向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">1532</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="积木" data-keys="积木 街景 搭建 2023">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集街景积木搭建系列，成型的街角建筑模型">
+            <span class="card-badge">积木 · 街景</span>
+          </div>
+          <div class="card-body">
+            <h3>街景积木搭建全记录：从地基到招牌</h3>
+            <p>一套三千片的街景，从地基到招牌分六期完成。期间讲灯光走线、砖缝对齐和人仔摆位，是爱玩玩具的大成最有耐心的系列。</p>
+            <div class="card-meta"><span>2023 起</span><span>24 集</span><span>进阶向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">1785</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="机甲" data-keys="机甲 涂装 上色 2024">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1607920591413-4ec007e70023?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集机甲涂装系列，喷笔与已上色的模型部件">
+            <span class="card-badge">机甲 · 涂装</span>
+          </div>
+          <div class="card-body">
+            <h3>机甲涂装入门：避开新手最容易踩的坑</h3>
+            <p>底漆浓度、遮盖顺序、分色逻辑逐条演示。爱玩玩具的大成建议先用废件练手，再上爱机，这套方法在爱玩玩具的大成全集里被称为“先试后喷”。</p>
+            <div class="card-meta"><span>2024 起</span><span>28 集</span><span>动手向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">1203</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="复古" data-keys="复古 手办 原创 2025">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1558060370-d644479cb6f7?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集原创手办系列，展柜中的小型原创角色模型">
+            <span class="card-badge">手办 · 原创</span>
+          </div>
+          <div class="card-body">
+            <h3>原创手办小史：小工作室如何做出辨识度</h3>
+            <p>走访几家小型工作室，聊造型、开模与量产之间的取舍。爱玩玩具的大成全集这一部分更像访谈记录，信息密度高。</p>
+            <div class="card-meta"><span>2025 起</span><span>16 集</span><span>深度向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">842</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="修复" data-keys="修复 收纳 保养 2026">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80" alt="爱玩玩具的大成全集保养系列，恒温恒湿展柜中的玩具收纳场景">
+            <span class="card-badge">保养 · 收纳</span>
+          </div>
+          <div class="card-body">
+            <h3>玩具保养与收纳：让收藏多陪你十年</h3>
+            <p>湿度、光照、防尘与摆放密度，都是老玩家绕不开的话题。爱玩玩具的大成用自建展柜做对照实验，把结果连同踩坑过程一并收录。</p>
+            <div class="card-meta"><span>2026 起</span><span>12 集</span><span>实用向</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button">👍 <span class="num">688</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hidden" id="emptyTip" style="margin-top:1.2rem;color:var(--ink-soft);font-size:.9rem;">没有匹配到相关搜索结果，试试“积木”“机甲”或年份数字。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Timeline</div>
+        <h2>爱玩玩具的大成全集更新动态</h2>
+        <p>按时间记录近期上新、补档与线下活动，帮助老观众找回熟悉的节奏。</p>
+      </div>
+      <div class="panel" style="padding:1.4rem clamp(1rem,3vw,1.8rem);">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <strong>保养系列第十一集上线</strong>
+            <p>本期记录展柜除湿方案的长期对照结果，爱玩玩具的大成全集同步补齐了前两集的分段章节，方便跳转重点。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-17">2026 年 10 月 17 日</time>
+            <strong>复古铁皮系列开启重制补档</strong>
+            <p>早期画质较低的内容重新整理字幕与章节，旧片新看，爱玩玩具的大成在片尾补充了当前的价格参考与入手建议。</p>
+          </li>
+          <li>
+            <time datetime="2026-09-05">2026 年 9 月 5 日</time>
+            <strong>线下玩具修复体验日</strong>
+            <p>现场开放二十个修复工作台，参加者自带一件旧玩具，由爱玩玩具的大成团队引导完成清洁与除锈流程。</p>
+          </li>
+          <li>
+            <time datetime="2026-07-22">2026 年 7 月 22 日</time>
+            <strong>机甲涂装系列第二季定档</strong>
+            <p>新一季转向水性漆与旧化技法，爱玩玩具的大成全集目录中已预留章节位，更新将保持每周三晚间的固定频率。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Guide</div>
+        <h2>观看指南与常见问题</h2>
+        <p>第一次看爱玩玩具的大成全集，可以从这里的顺序建议开始，也可以直接展开下方问题查看具体说明。</p>
+      </div>
+
+      <div class="split" style="align-items:start;">
+        <div class="about-text">
+          <h3>新观众推荐路线</h3>
+          <p>如果你只是路过，建议先看《机甲可动测评》任意一集，了解爱玩玩具的大成的表达方式；如果准备自己动手拼搭，从《入门积木十八讲》前三集开始即可，不必从头追完。想找情怀的观众，直接跳到《复古铁皮往事》。</p>
+          <h3>爱玩玩具的大成全集的观看顺序建议</h3>
+          <p>入门向 → 动手向 → 深度向。这条路线的好处是先建立标准，再看细节，不会因为术语陌生而中途劝退。修复向内容建议留到最后，它需要一点耐心，也更考验观看者的兴趣浓度。</p>
+          <h3>关于内容形式</h3>
+          <p>爱玩玩具的大成全集以长视频为主，单集普遍在十二到二十五分钟之间，节奏偏慢但信息完整。所有开箱均保留原速段，不刻意加速，方便观众判断手感与声音。</p>
+        </div>
+        <div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">爱玩玩具的大成全集是官方整理的吗？<span class="plus">＋</span></button>
+            <div class="faq-a"><p>是的，本页由爱玩玩具的大成团队维护，目录、分集与更新时间均以原创作者发布为准，任何第三方转载版本都不作为收录依据。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">更新频率是怎样的？<span class="plus">＋</span></button>
+            <div class="faq-a"><p>常规为每周三晚间更新一集，遇到线下活动或系列切换时会提前一周在动态中说明，节日期间偶尔停更但不跳更。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">老观众如何快速补看？<span class="plus">＋</span></button>
+            <div class="faq-a"><p>使用上方目录的筛选框，输入年份或系列名即可定位。收藏按钮会把该系列标记在当前设备，方便下次直接继续。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">可以投稿自己的玩具故事吗？<span class="plus">＋</span></button>
+            <div class="faq-a"><p>可以。页面底部提供了投稿入口，说明玩具类型、入手年份和你想讲的重点即可，团队会挑选合适的选题安排拍摄或文字呈现。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments -->
+  <section id="comments">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Community</div>
+        <h2>粉丝评论与反馈</h2>
+        <p>来自长期观众的留言，内容涉及拼搭技巧、修复心得与收藏建议，欢迎继续补充你的经验。</p>
+      </div>
+      <div class="panel" style="padding:clamp(1rem,3vw,1.8rem);">
+        <div class="comment-status">
+          <span id="commentCount">已展开 2 条评论</span>
+          <button class="act" type="button" id="expandComments">展开更多评论</button>
+          <button class="act" type="button" id="shareBtn">分享本页</button>
+          <button class="act" type="button" id="copyBtn">复制链接</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li>
+            <span class="who">阿木工坊</span>
+            <p>照着《旧玩具修复手记》第七集的处理顺序做，生锈的弹簧真的救回来了。爱玩玩具的大成全集里这类细节讲得很实在，不玄乎。</p>
+          </li>
+          <li>
+            <span class="who">橙子不加冰</span>
+            <p>入门积木十八讲适合陪孩子一起看，节奏慢但每一步都说清楚了，比自己啃说明书省心不少。</p>
+          </li>
+          <li class="hidden extra-comment">
+            <span class="who">夜航船</span>
+            <p>街景那套我边看边跟，灯光走线按爱玩玩具的大成的方法排，一次点亮，没返工。</p>
+          </li>
+          <li class="hidden extra-comment">
+            <span class="who">铁皮小兵</span>
+            <p>复古系列建议再做几期产地考据，老玩具的铭文信息特别有意思，希望全集能继续补。</p>
+          </li>
+          <li class="hidden extra-comment">
+            <span class="who">白昼梦</span>
+            <p>保养收纳那集讲的展柜湿度对照实验，我照做之后老手办的泛黄确实慢了很多。</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你的玩具故事交给爱玩玩具的大成全集</h2>
+          <p>柜子里那件舍不得丢的旧玩具，或许就是下一集的主角。留下类型、年份和你想讲的部分，团队会整理成值得留下的记录。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;">
+          <button class="btn btn-primary" type="button" id="submitBtn">我要投稿</button>
+          <a class="btn btn-ghost" href="#episodes">回到目录</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>爱玩玩具的大成全集</h4>
+        <p>专注玩具开箱、测评与修复的内容聚合页面，收录积木、机甲、复古铁皮与原创手办等系列，持续更新，欢迎长期关注。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#intro">大成其人</a></li>
+          <li><a href="#episodes">全集目录</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#comments">粉丝评论</a></li>
+          <li><a href="#" id="footerSubmit">玩具故事投稿</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 爱玩玩具的大成全集 · 内容整理与维护</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请准备以下信息：玩具类型、入手年份、你最想讲的一段经历。确认后即可提交至爱玩玩具的大成全集选题池，团队会在七个工作日内回复。</p>
+    <div style="margin-top:1.1rem;display:flex;gap:.6rem;flex-wrap:wrap;">
+      <button class="btn btn-primary" type="button" id="modalConfirm">我明白了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      mainNav.querySelectorAll('a').forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 目录筛选 + 标签 + 搜索 */
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var keys = (card.getAttribute('data-keys') + ' ' + card.querySelector('h3').textContent).toLowerCase();
+      var qOk = q === '' || keys.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if(show) shown++;
+    });
+    resultHint.textContent = '共 ' + shown + ' 个主题系列';
+    emptyTip.classList.toggle('hidden', shown !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var on = likeBtn.classList.toggle('liked');
+      numEl.textContent = on ? n + 1 : n - 1;
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已点赞这一集' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入你的收藏' : '已移出收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var expandBtn = document.getElementById('expandComments');
+  var commentCount = document.getElementById('commentCount');
+  var expanded = false;
+  expandBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    document.querySelectorAll('.extra-comment').forEach(function(li){
+      li.classList.toggle('hidden', !expanded);
+    });
+    commentCount.textContent = expanded ? '已展开 5 条评论' : '已展开 2 条评论';
+    expandBtn.textContent = expanded ? '收起评论' : '展开更多评论';
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){ showToast('复制失败，请手动复制地址'); });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var msg = '把爱玩玩具的大成全集分享给同样喜欢玩具的朋友吧。';
+    if(navigator.share){
+      navigator.share({title:'爱玩玩具的大成全集', url:window.location.href}).catch(function(){});
+    } else {
+      showToast(msg);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '请准备以下信息：玩具类型、入手年份、你最想讲的一段经历。确认后即可提交至爱玩玩具的大成全集选题池，团队会在七个工作日内回复。');
+  });
+  document.getElementById('footerSubmit').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('投稿入口', '请准备以下信息：玩具类型、入手年份、你最想讲的一段经历。确认后即可提交至爱玩玩具的大成全集选题池，团队会在七个工作日内回复。');
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录你的投稿意向');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
